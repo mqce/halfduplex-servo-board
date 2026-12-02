@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "date": "2026-12-02T21:02:54",
+    "date": "2026-12-02T21:19:53",
     "generator": "KiCad 10.0.8",
     "project": "feetech-halfduplex-ws2",
     "board_name": "feetech-halfduplex-ws2"
@@ -12,8 +12,8 @@
     "area": "1008.00 mm²",
     "front_component_density": "39.17",
     "back_component_density": "6.63",
-    "front_copper_area": "846.217 mm²",
-    "back_copper_area": "881.031 mm²",
+    "front_copper_area": "1005.435 mm²",
+    "back_copper_area": "901.523 mm²",
     "min_track_clearance": "0.2125 mm",
     "min_track_width": "0.2000 mm",
     "min_drill_diameter": "0.3000 mm",
@@ -32,7 +32,7 @@
     "press_fit": 0
   },
   "vias": {
-    "through": 7,
+    "through": 14,
     "blind": 0,
     "buried": 0,
     "micro": 0
@@ -60,6 +60,16 @@
     }
   },
   "drill_holes": [
+    {
+      "count": 9,
+      "shape": "Round",
+      "x_size": "0.4000 mm",
+      "y_size": "0.4000 mm",
+      "plated": true,
+      "source": "Via",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
     {
       "count": 6,
       "shape": "Round",
@@ -107,16 +117,6 @@
       "y_size": "1.4000 mm",
       "plated": true,
       "source": "Pad",
-      "start_layer": "F.Cu",
-      "stop_layer": "B.Cu"
-    },
-    {
-      "count": 2,
-      "shape": "Round",
-      "x_size": "0.4000 mm",
-      "y_size": "0.4000 mm",
-      "plated": true,
-      "source": "Via",
       "start_layer": "F.Cu",
       "stop_layer": "B.Cu"
     }

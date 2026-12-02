@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/workspace/kicad-mcp-eval/design/feetech-halfduplex-ws2/feetech-halfduplex-ws2.kicad_sch")
-		(date "2026-12-02T21:02:07")
+		(date "2026-12-02T21:19:06")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -1525,12 +1525,6 @@
 			(lib_id "")
 			(members
 				(member
-					(uuid "/f2ab86a7-65d4-527f-87df-a10c3cff9cf3")
-				)
-				(member
-					(uuid "/e73cd2b7-e3cc-56e7-a06e-78efe9f750b1")
-				)
-				(member
 					(uuid "/ef00339f-7cef-5c76-9169-d4c794011d07")
 				)
 				(member
@@ -1550,6 +1544,12 @@
 				)
 				(member
 					(uuid "/29e666fd-9a9e-5938-a024-ed96dd79d18f")
+				)
+				(member
+					(uuid "/f2ab86a7-65d4-527f-87df-a10c3cff9cf3")
+				)
+				(member
+					(uuid "/e73cd2b7-e3cc-56e7-a06e-78efe9f750b1")
 				)
 				(member
 					(uuid "/1dab9687-79eb-59dc-a439-c6cc60d317f0")
