@@ -1,11 +1,23 @@
 {
  "erc": {
-  "ts": "2026-12-02T20:57:20",
-  "revision": "77711586c37ac96c",
+  "ts": "2026-12-02T21:02:56",
+  "revision": "a348d14f1ab7210b",
   "signatures": [],
   "messages": {},
   "errors": 0,
   "warnings": 0,
+  "excluded": 0,
+  "top": []
+ },
+ "drc": {
+  "ts": "2026-12-02T21:02:58",
+  "revision": "61e7259ec0970194",
+  "signatures": [],
+  "messages": {},
+  "errors": 0,
+  "warnings": 0,
+  "unconnected": 0,
+  "parity": 0,
   "excluded": 0,
   "top": []
  }

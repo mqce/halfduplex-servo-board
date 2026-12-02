@@ -1,0 +1,145 @@
+{
+ "checked_at": "2026-12-03 06:03 JST",
+ "parts": {
+  "C7834": {
+   "jlc": {
+    "stock": 56112,
+    "type": "expand",
+    "pref": false,
+    "mpn": "SN74LVC1G126DBVR",
+    "price": 0.0677
+   },
+   "lcsc": {
+    "stock": 54540,
+    "mpn": "SN74LVC1G126DBVR",
+    "price": 0.0685
+   }
+  },
+  "C23654": {
+   "jlc": {
+    "stock": 95580,
+    "type": "expand",
+    "pref": false,
+    "mpn": "SN74LVC1G125DBVR",
+    "price": 0.0676
+   },
+   "lcsc": {
+    "stock": 94760,
+    "mpn": "SN74LVC1G125DBVR",
+    "price": 0.0682
+   }
+  },
+  "C7420354": {
+   "jlc": {
+    "stock": 479477,
+    "type": "expand",
+    "pref": true,
+    "mpn": "MMBT3906",
+    "price": 0.0118
+   },
+   "lcsc": {
+    "stock": 460200,
+    "mpn": "MMBT3906",
+    "price": 0.0119
+   }
+  },
+  "C32713270": {
+   "jlc": {
+    "stock": 96780,
+    "type": "expand",
+    "pref": false,
+    "mpn": "HX PZ2.54-1x4P ZZ",
+    "price": 0.0328
+   },
+   "lcsc": {
+    "stock": 94070,
+    "mpn": "HX PZ2.54-1x4P ZZ",
+    "price": 0.0332
+   }
+  },
+  "C48579978": {
+   "jlc": {
+    "stock": 3516,
+    "type": "expand",
+    "pref": false,
+    "mpn": "A2501WV-3P",
+    "price": 0.0343
+   },
+   "lcsc": {
+    "stock": 3500,
+    "mpn": "A2501WV-3P",
+    "price": 0.0344
+   }
+  },
+  "C474881": {
+   "jlc": {
+    "stock": 39669,
+    "type": "expand",
+    "pref": false,
+    "mpn": "KF301-5.0-2P",
+    "price": 0.1018
+   },
+   "lcsc": {
+    "stock": 35620,
+    "mpn": "KF301-5.0-2P",
+    "price": 0.1028
+   }
+  },
+  "C25744": {
+   "jlc": {
+    "stock": 27338074,
+    "type": "base",
+    "pref": false,
+    "mpn": "0402WGF1002TCE",
+    "price": 0.001
+   },
+   "lcsc": {
+    "stock": 4396600,
+    "mpn": "0402WGF1002TCE",
+    "price": 0.001
+   }
+  },
+  "C25765": {
+   "jlc": {
+    "stock": 2946993,
+    "type": "base",
+    "pref": false,
+    "mpn": "0402WGF2002TCE",
+    "price": 0.001
+   },
+   "lcsc": {
+    "stock": 1158500,
+    "mpn": "0402WGF2002TCE",
+    "price": 0.001
+   }
+  },
+  "C1525": {
+   "jlc": {
+    "stock": 36088307,
+    "type": "base",
+    "pref": false,
+    "mpn": "CL05B104KO5NNNC",
+    "price": 0.0021
+   },
+   "lcsc": {
+    "stock": 21058300,
+    "mpn": "CL05B104KO5NNNC",
+    "price": 0.0021
+   }
+  },
+  "C12891": {
+   "jlc": {
+    "stock": 3340075,
+    "type": "base",
+    "pref": false,
+    "mpn": "CL31A226KAHNNNE",
+    "price": 0.0739
+   },
+   "lcsc": {
+    "stock": 2583480,
+    "mpn": "CL31A226KAHNNNE",
+    "price": 0.0746
+   }
+  }
+ }
+}

@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/workspace/kicad-mcp-eval/design/feetech-halfduplex-ws2/feetech-halfduplex-ws2.kicad_sch")
-		(date "2026-12-02T20:57:27")
+		(date "2026-12-02T21:02:07")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -20,7 +20,7 @@
 				)
 				(comment
 					(number "2")
-					(value "Blocks: POWER INPUT J1 · SN74LVC1G126DBVR · SN74LVC1G125DBVR")
+					(value "Blocks: POWER INPUT J1 · M2 · SN74LVC1G126DBVR · SN74LVC1G125DBVR")
 				)
 				(comment
 					(number "3")
@@ -285,6 +285,218 @@
 							(num "2")
 						)
 					)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ce0ea53a-6bd7-49a4-b644-7fa89c50e7a1")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4bd43266-c224-4dc1-9039-b09885ee60ff")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "659ac3fb-7846-48ce-85f9-a8d705051533")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4c717bfa-2fb3-4e10-a44e-c210a1a41e03")
+			(units
+				(unit
+					(name "A")
+					(pins)
 				)
 			)
 		)
@@ -1285,62 +1497,98 @@
 	(groups
 		(group
 			(name "copper:block:J4")
-			(uuid "/292d6d41-fb27-54eb-9e5c-2e9b2e6a3e75")
-			(lib_id "")
-			(members)
-		)
-		(group
-			(name "copper:block:J1")
-			(uuid "/55480154-84dc-51c6-b336-c4ca2010f3c2")
-			(lib_id "")
-			(members)
-		)
-		(group
-			(name "copper:block:J3")
-			(uuid "/7172a93c-f861-58c9-b750-4a0646066e77")
-			(lib_id "")
-			(members)
-		)
-		(group
-			(name "copper:layout:12a14cb05620")
-			(uuid "/b4a9b114-c253-5f56-94f5-fb3da5f899da")
-			(lib_id "")
-			(members
-				(member
-					(uuid "/de3fcfad-1740-5b7f-8bb7-8360b564d63e")
-				)
-				(member
-					(uuid "/e2c3e183-921c-561e-b93c-445756b6bcdf")
-				)
-				(member
-					(uuid "/db92ffad-7d58-5e58-9695-09d5546a9998")
-				)
-				(member
-					(uuid "/7172a93c-f861-58c9-b750-4a0646066e77")
-				)
-				(member
-					(uuid "/55480154-84dc-51c6-b336-c4ca2010f3c2")
-				)
-				(member
-					(uuid "/292d6d41-fb27-54eb-9e5c-2e9b2e6a3e75")
-				)
-			)
-		)
-		(group
-			(name "copper:block:U2")
-			(uuid "/de3fcfad-1740-5b7f-8bb7-8360b564d63e")
-			(lib_id "")
-			(members)
-		)
-		(group
-			(name "copper:block:J2")
-			(uuid "/e2c3e183-921c-561e-b93c-445756b6bcdf")
+			(uuid "/4ff74615-89ab-5c8e-b000-ac104d9d723f")
 			(lib_id "")
 			(members)
 		)
 		(group
 			(name "copper:block:U1")
-			(uuid "/db92ffad-7d58-5e58-9695-09d5546a9998")
+			(uuid "/62698e5f-cbb1-5160-8f9c-638da3af6a47")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:U2")
+			(uuid "/78657657-0bd8-536e-b31e-929a46807748")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:J1")
+			(uuid "/e73cd2b7-e3cc-56e7-a06e-78efe9f750b1")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:layout:809594a32cec")
+			(uuid "/0be12216-ffc8-5260-b945-bdd670cc5ad3")
+			(lib_id "")
+			(members
+				(member
+					(uuid "/f2ab86a7-65d4-527f-87df-a10c3cff9cf3")
+				)
+				(member
+					(uuid "/e73cd2b7-e3cc-56e7-a06e-78efe9f750b1")
+				)
+				(member
+					(uuid "/ef00339f-7cef-5c76-9169-d4c794011d07")
+				)
+				(member
+					(uuid "/97d14b85-3efe-50d4-8d95-37d124e3a348")
+				)
+				(member
+					(uuid "/78657657-0bd8-536e-b31e-929a46807748")
+				)
+				(member
+					(uuid "/62698e5f-cbb1-5160-8f9c-638da3af6a47")
+				)
+				(member
+					(uuid "/4ff74615-89ab-5c8e-b000-ac104d9d723f")
+				)
+				(member
+					(uuid "/4c38462b-e619-5047-9a41-7cc9acabd2f9")
+				)
+				(member
+					(uuid "/29e666fd-9a9e-5938-a024-ed96dd79d18f")
+				)
+				(member
+					(uuid "/1dab9687-79eb-59dc-a439-c6cc60d317f0")
+				)
+			)
+		)
+		(group
+			(name "copper:block:H2")
+			(uuid "/1dab9687-79eb-59dc-a439-c6cc60d317f0")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:H4")
+			(uuid "/29e666fd-9a9e-5938-a024-ed96dd79d18f")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:J3")
+			(uuid "/4c38462b-e619-5047-9a41-7cc9acabd2f9")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:J2")
+			(uuid "/97d14b85-3efe-50d4-8d95-37d124e3a348")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:H1")
+			(uuid "/ef00339f-7cef-5c76-9169-d4c794011d07")
+			(lib_id "")
+			(members)
+		)
+		(group
+			(name "copper:block:H3")
+			(uuid "/f2ab86a7-65d4-527f-87df-a10c3cff9cf3")
 			(lib_id "")
 			(members)
 		)
@@ -1631,6 +1879,28 @@
 			)
 		)
 		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+		(libpart
 			(lib "Transistor_BJT")
 			(part "MMBT3906")
 			(description "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23")
@@ -1689,6 +1959,10 @@
 		(library
 			(logical "Device")
 			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
 		)
 		(library
 			(logical "Transistor_BJT")
@@ -1935,7 +2209,7 @@
 		(net
 			(code "8")
 			(name "VSERVO")
-			(class "Default")
+			(class "ServoPower")
 			(node
 				(ref "C3")
 				(pin "1")
