@@ -1,18 +1,10 @@
-board 36.0 x 28.0 mm; JLC/KiCad min copper-edge 0.3 mm
+board 24.0 x 28.0 mm at (106.0,100.0)-(130.0,128.0); JLC/KiCad min copper-edge 0.3 mm
 closest copper to board edge (tracks/pads/vias):
+  0.800 mm  via GND
+  1.130 mm  pad J1.4
   1.190 mm  track MCU_RX
   1.190 mm  track MCU_RX
   1.190 mm  track MCU_RX
   1.650 mm  pad J1.1
-  1.650 mm  pad J1.2
 closest zone fill vertex to board edge: 0.300 mm  (zone_fill_vertex F.Cu F.Cu)
-M2 holes (centre x,y rel. board origin; drill):
-  H3: (3.5, 24.5) mm  drill=2.2  edge-to-hole-wall=2.40 mm
-  H4: (32.5, 24.5) mm  drill=2.2  edge-to-hole-wall=2.40 mm
-  H2: (32.5, 3.5) mm  drill=2.2  edge-to-hole-wall=2.40 mm
-  H1: (3.5, 3.5) mm  drill=2.2  edge-to-hole-wall=2.40 mm
-hole-wall to nearest copper/pads (tracks, vias, pads; GND/VSERVO pour has its own DRC hole clearance):
-  H3: 3.24 mm to via
-  H4: 2.64 mm to pad J1.4
-  H2: 3.76 mm to pad J3.3
-  H1: 2.21 mm to via
+No mounting holes (H1-H4 removed).

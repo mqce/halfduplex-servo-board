@@ -1,38 +1,38 @@
 {
   "metadata": {
-    "date": "2026-12-02T21:19:53",
+    "date": "2026-12-03T02:52:42",
     "generator": "KiCad 10.0.8",
     "project": "feetech-halfduplex-ws2",
     "board_name": "feetech-halfduplex-ws2"
   },
   "board": {
     "has_outline": true,
-    "width": "36.0000 mm",
+    "width": "24.0000 mm",
     "height": "28.0000 mm",
-    "area": "1008.00 mm²",
-    "front_component_density": "39.17",
-    "back_component_density": "6.63",
-    "front_copper_area": "1005.435 mm²",
-    "back_copper_area": "901.523 mm²",
+    "area": "672.00 mm²",
+    "front_component_density": "47.59",
+    "back_component_density": "7.73",
+    "front_copper_area": "717.961 mm²",
+    "back_copper_area": "613.657 mm²",
     "min_track_clearance": "0.2125 mm",
     "min_track_width": "0.2000 mm",
     "min_drill_diameter": "0.3000 mm",
     "board_thickness": "1.6000 mm",
-    "front_footprint_area": "394.849 mm²",
-    "back_footprint_area": "66.785 mm²",
-    "front_footprint_density": "39.17",
-    "back_footprint_density": "6.63"
+    "front_footprint_area": "319.777 mm²",
+    "back_footprint_area": "51.931 mm²",
+    "front_footprint_density": "47.59",
+    "back_footprint_density": "7.73"
   },
   "pads": {
     "through_hole": 12,
     "smd": 29,
     "connector": 0,
-    "npth": 4,
+    "npth": 0,
     "castellated": 0,
     "press_fit": 0
   },
   "vias": {
-    "through": 14,
+    "through": 12,
     "blind": 0,
     "buried": 0,
     "micro": 0
@@ -49,19 +49,19 @@
       "total": 11
     },
     "unspecified": {
-      "front": 4,
+      "front": 0,
       "back": 0,
-      "total": 4
+      "total": 0
     },
     "total": {
-      "front": 19,
+      "front": 15,
       "back": 0,
-      "total": 19
+      "total": 15
     }
   },
   "drill_holes": [
     {
-      "count": 9,
+      "count": 7,
       "shape": "Round",
       "x_size": "0.4000 mm",
       "y_size": "0.4000 mm",
@@ -87,16 +87,6 @@
       "y_size": "0.3000 mm",
       "plated": true,
       "source": "Via",
-      "start_layer": "F.Cu",
-      "stop_layer": "B.Cu"
-    },
-    {
-      "count": 4,
-      "shape": "Round",
-      "x_size": "2.2000 mm",
-      "y_size": "2.2000 mm",
-      "plated": false,
-      "source": "Pad",
       "start_layer": "F.Cu",
       "stop_layer": "B.Cu"
     },
