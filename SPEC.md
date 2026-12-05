@@ -1,5 +1,28 @@
 # Feetech SCS/STS half-duplex adapter — ws2 (Waveshare topology, 2 servo ports, screw terminal)
 
+## 2026-12-05 revision (review vs Waveshare Bus Servo Driver HAT A)
+
+Board is **38 × 25 mm** (outline origin 100, 100). This board is the general-purpose adapter: 5 V from `usbc-power-split-board`, or a servo supply in the 4-7.4 V range printed on the board. Do not feed a full 2S charge (8.4 V) into the servos. The servo-rail bulk and the 9 V TVS live here. The power board stays a dedicated 5 V feed (PTC + SMAJ5.0A); its C1 should be a small USB/ESP capacitor, not a second 470 µF in series with C4.
+
+| Change | Detail |
+|---|---|
+| J2, J3 | A2501WV-3P (JST XH, does not mate with Feetech 5264 cables) → **A2505WV-3P** (C225432, Molex 5267 / 22-03-5035 family). Pin 1 = GND, 2 = VSERVO, 3 = SDATA, matching the Feetech SCS0009 and STS3215 specs (5264-3P, 1 GND / 2 Vcc / 3 Signal). EasyEDA pad 1 is the +X end, which has the fab pin-1 mark. Front view, left to right, is S / V / G. |
+| D1 | H5VSD3B (C20615806), bidirectional ESD, Vrwm 5 V, **1.5 pF**, SOD-323, SDATA to GND, next to J3. The power board does not protect this wire. |
+| D2 | SMAJ9.0A (C283976), cathode on VSERVO. Vrwm 9 V, so a 2S pack at 8.4 V does not conduct it. SMAJ5.0A would. |
+| C4 | AISHI SPZ1CM221E08O00RAXXX (C122241), 220 µF 16 V polymer, ESR 20 mΩ, radial 6.3 × 8 mm, pitch 2.5 mm. Positive (pad 1) faces J4. |
+| C3 | Already 22 µF 25 V (C12891). No part change. |
+| H1–H4 | NPTH M2, drill 2.2 mm, centres inset 3.5 mm from the outline. Excluded from BOM and CPL. |
+| J1 | Front silk, under the header: GND, 3V3, ESP_TX, ESP_RX. ESP_TX is J1.3: connect the ESP's TX there (straight into U1.A). Back silk matches. VCC is the MCU I/O rail (3.3 V). 5 V on this pin pulls MCU_RX up to 5 V. |
+| J4 silk | `4-7.4V` on both sides. Pin 1 is +. SCS0009's practical maximum is about 7.4 V, so the legend does not invite a full 2S charge (8.4 V). D2 still stands off 8.4 V. |
+| Pads | J4, J2/J3 pins 1 and 2, J1 pin 1, C3 and C4 use thermal relief (0.7 mm spokes). SMD signal pads stay solid. Vias that sat in SMD pads are dog-boned so solder mask remains between the pad and the via. |
+| Copper | VSERVO bar under the servo connectors is 2 mm on both layers, stitched with 0.3 mm drills. The J4 spine is 2 mm on B.Cu. GND pour stays 0.5 mm off the outline. |
+
+A2505WV-3P is rated about 3 A per pin. Splitting the load across J2 and J3 is fine. Do not daisy-chain about 4 A through one port.
+
+Before first power-up, unplugged, check continuity: the black wire of a Feetech 5264 cable (GND, pin 1) must beep to J4 pin 2, not to SDATA. Confirm the housing notch against a real 5264 cable before ordering.
+
+Sections below this heading describe the 2026-12-03 24 × 28 mm / A2501 board except where a later sentence contradicts them.
+
 Variant of ../feetech-halfduplex-ws (commit 0202cc6, unchanged). Requested 2026-12-03 (t35u):
 "j4をよくあるターミナルブロックに変えて、出力を2系統にしたバージョンを作って。あとm2の穴を4隅に。"
 Then t39u: "せっかくだけど、基板を小さくしたいのでネジ穴を全部無くして" — H1–H4 and their keepouts removed, outline shrunk.

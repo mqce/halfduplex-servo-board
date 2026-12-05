@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "/workspace/kicad-mcp-eval/design/feetech-halfduplex-ws2/feetech-halfduplex-ws2.kicad_sch")
-		(date "2026-12-03T02:51:57")
+		(source "C:\\repos\\halfduplex-servo-board\\feetech-halfduplex-ws2.kicad_sch")
+		(date "2026-12-05T21:35:30")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -289,6 +289,458 @@
 			)
 		)
 		(comp
+			(ref "C4")
+			(value "220uF")
+			(footprint "copper-lcsc:CAP-TH_BD6.3-P2.50-D1.0-FD")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151538_AISHI-Aihua-Group-SPZ1CM221E08O00RAXXX_C122241.pdf")
+			(description "-55℃~+105℃ 16V 2.5mm 2.7A@100kHz 2000hrs@105℃ 20mΩ@100kHz 220uF 6.3mm 8mm Polarized ±20% Plugin,D6.3xL8mm Polymer Aluminum Capacitors ROHS")
+			(fields
+				(field
+					(name "LCSC") "C122241")
+				(field
+					(name "MPN") "SPZ1CM221E08O00RAXXX")
+				(field
+					(name "Manufacturer") "AISHI(Aihua Group)")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+				(field
+					(name "Footprint") "copper-lcsc:CAP-TH_BD6.3-P2.50-D1.0-FD")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151538_AISHI-Aihua-Group-SPZ1CM221E08O00RAXXX_C122241.pdf")
+				(field
+					(name "Description") "-55℃~+105℃ 16V 2.5mm 2.7A@100kHz 2000hrs@105℃ 20mΩ@100kHz 220uF 6.3mm 8mm Polarized ±20% Plugin,D6.3xL8mm Polymer Aluminum Capacitors ROHS")
+			)
+			(libsource
+				(lib "copper-lcsc")
+				(part "SPZ1CM221E08O00RAXXX_C122241")
+				(description "-55℃~+105℃ 16V 2.5mm 2.7A@100kHz 2000hrs@105℃ 20mΩ@100kHz 220uF 6.3mm 8mm Polarized ±20% Plugin,D6.3xL8mm Polymer Aluminum Capacitors ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C122241")
+			)
+			(property
+				(name "MPN")
+				(value "SPZ1CM221E08O00RAXXX")
+			)
+			(property
+				(name "Manufacturer")
+				(value "AISHI(Aihua Group)")
+			)
+			(property
+				(name "JLC Class")
+				(value "Extended")
+			)
+			(property
+				(name "Source")
+				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C122241 SPZ1CM221E08O00RAXXX electrolytic")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4f333916-46f9-4280-81b0-bafe240e48ed")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "H5VSD3B")
+			(footprint "copper-lcsc:SOD-323_L1.8-W1.3-LS2.7-BI")
+			(datasheet "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756315097717858304")
+			(description "-55℃~+155℃ 1.5pF 200nA 20V 25A@8/20us 500W@8/20us 5V 9V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS")
+			(fields
+				(field
+					(name "LCSC") "C20615806")
+				(field
+					(name "MPN") "H5VSD3B")
+				(field
+					(name "Manufacturer") "hongjiacheng")
+				(field
+					(name "JLC Class") "Preferred")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+				(field
+					(name "Footprint") "copper-lcsc:SOD-323_L1.8-W1.3-LS2.7-BI")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756315097717858304")
+				(field
+					(name "Description") "-55℃~+155℃ 1.5pF 200nA 20V 25A@8/20us 500W@8/20us 5V 9V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS")
+			)
+			(libsource
+				(lib "copper-lcsc")
+				(part "H5VSD3B_C20615806")
+				(description "-55℃~+155℃ 1.5pF 200nA 20V 25A@8/20us 500W@8/20us 5V 9V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C20615806")
+			)
+			(property
+				(name "MPN")
+				(value "H5VSD3B")
+			)
+			(property
+				(name "Manufacturer")
+				(value "hongjiacheng")
+			)
+			(property
+				(name "JLC Class")
+				(value "Preferred")
+			)
+			(property
+				(name "Source")
+				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C20615806 H5VSD3B esd")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cf1bb477-3119-4a2b-99c2-26c6790b5f40")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "SMAJ9.0A")
+			(footprint "copper-lcsc:SMA_L4.3-W2.6-LS5.0-RD")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_DOWO-SMAJ9-0A_C283976.pdf")
+			(description "-55℃~+150℃ 10V 15.4V 25.97A 400W@10/1000us 5uA 9V TVS Unidirectional SMA(DO-214AC) ESD and Surge Protection (TVS/ESD) ROHS")
+			(fields
+				(field
+					(name "LCSC") "C283976")
+				(field
+					(name "MPN") "SMAJ9.0A")
+				(field
+					(name "Manufacturer") "DOWO")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+				(field
+					(name "Footprint") "copper-lcsc:SMA_L4.3-W2.6-LS5.0-RD")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_DOWO-SMAJ9-0A_C283976.pdf")
+				(field
+					(name "Description") "-55℃~+150℃ 10V 15.4V 25.97A 400W@10/1000us 5uA 9V TVS Unidirectional SMA(DO-214AC) ESD and Surge Protection (TVS/ESD) ROHS")
+			)
+			(libsource
+				(lib "copper-lcsc")
+				(part "SMAJ9.0A_C283976")
+				(description "-55℃~+150℃ 10V 15.4V 25.97A 400W@10/1000us 5uA 9V TVS Unidirectional SMA(DO-214AC) ESD and Surge Protection (TVS/ESD) ROHS")
+			)
+			(property
+				(name "LCSC")
+				(value "C283976")
+			)
+			(property
+				(name "MPN")
+				(value "SMAJ9.0A")
+			)
+			(property
+				(name "Manufacturer")
+				(value "DOWO")
+			)
+			(property
+				(name "JLC Class")
+				(value "Extended")
+			)
+			(property
+				(name "Source")
+				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C283976 SMAJ9.0A esd")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ff02e73f-3ff7-4e92-b1c5-374bd9ecc22f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fff1542e-7b94-4646-b342-f26d797ab117")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fa7c4477-615a-4a5a-9b52-4df67a2941a6")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f38e929c-7f43-4c0c-a688-2355ce722939")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "feetech-halfduplex-ws2")
+			)
+			(property
+				(name "Sheetfile")
+				(value "feetech-halfduplex-ws2.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "55a9b46f-89a0-492c-a155-cc7826aa37a8")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
 			(ref "J1")
 			(value "HX PZ2.54-1x4P ZZ")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -374,15 +826,15 @@
 		)
 		(comp
 			(ref "J2")
-			(value "A2501WV-3P")
-			(footprint "copper-lcsc:CONN-TH_3P-P2.50_A2501WV-3P")
-			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2504241140_CJT-Changjiang-Connectors-A2501WV-3P_C48579978.pdf")
-			(description "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 XH Plugin,P=2.5mm Wire To Board Connector ROHS")
+			(value "A2505WV-3P")
+			(footprint "copper-lcsc:CONN-TH_A2505WV-3P")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CJT-Changjiang-Connectors-A2505WV-3P_C225432.pdf")
+			(description "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 插件,P=2.5mm Wire To Board Connector ROHS")
 			(fields
 				(field
-					(name "LCSC") "C48579978")
+					(name "LCSC") "C225432")
 				(field
-					(name "MPN") "A2501WV-3P")
+					(name "MPN") "A2505WV-3P")
 				(field
 					(name "Manufacturer") "CJT(Changjiang Connectors)")
 				(field
@@ -390,24 +842,26 @@
 				(field
 					(name "Footprint Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
 				(field
-					(name "Footprint") "copper-lcsc:CONN-TH_3P-P2.50_A2501WV-3P")
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
 				(field
-					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2504241140_CJT-Changjiang-Connectors-A2501WV-3P_C48579978.pdf")
+					(name "Footprint") "copper-lcsc:CONN-TH_A2505WV-3P")
 				(field
-					(name "Description") "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 XH Plugin,P=2.5mm Wire To Board Connector ROHS")
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CJT-Changjiang-Connectors-A2505WV-3P_C225432.pdf")
+				(field
+					(name "Description") "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 插件,P=2.5mm Wire To Board Connector ROHS")
 			)
 			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x03")
-				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+				(lib "copper-lcsc")
+				(part "A2505WV-3P_C225432")
+				(description "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 插件,P=2.5mm Wire To Board Connector ROHS")
 			)
 			(property
 				(name "LCSC")
-				(value "C48579978")
+				(value "C225432")
 			)
 			(property
 				(name "MPN")
-				(value "A2501WV-3P")
+				(value "A2505WV-3P")
 			)
 			(property
 				(name "Manufacturer")
@@ -422,6 +876,10 @@
 				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
 			)
 			(property
+				(name "Source")
+				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(property
 				(name "Sheetname")
 				(value "feetech-halfduplex-ws2")
 			)
@@ -431,11 +889,7 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
+				(value "C225432 A2505WV-3P connector")
 			)
 			(sheetpath
 				(names "/")
@@ -461,15 +915,15 @@
 		)
 		(comp
 			(ref "J3")
-			(value "A2501WV-3P")
-			(footprint "copper-lcsc:CONN-TH_3P-P2.50_A2501WV-3P")
-			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2504241140_CJT-Changjiang-Connectors-A2501WV-3P_C48579978.pdf")
-			(description "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 XH Plugin,P=2.5mm Wire To Board Connector ROHS")
+			(value "A2505WV-3P")
+			(footprint "copper-lcsc:CONN-TH_A2505WV-3P")
+			(datasheet "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CJT-Changjiang-Connectors-A2505WV-3P_C225432.pdf")
+			(description "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 插件,P=2.5mm Wire To Board Connector ROHS")
 			(fields
 				(field
-					(name "LCSC") "C48579978")
+					(name "LCSC") "C225432")
 				(field
-					(name "MPN") "A2501WV-3P")
+					(name "MPN") "A2505WV-3P")
 				(field
 					(name "Manufacturer") "CJT(Changjiang Connectors)")
 				(field
@@ -477,24 +931,26 @@
 				(field
 					(name "Footprint Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
 				(field
-					(name "Footprint") "copper-lcsc:CONN-TH_3P-P2.50_A2501WV-3P")
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
 				(field
-					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2504241140_CJT-Changjiang-Connectors-A2501WV-3P_C48579978.pdf")
+					(name "Footprint") "copper-lcsc:CONN-TH_A2505WV-3P")
 				(field
-					(name "Description") "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 XH Plugin,P=2.5mm Wire To Board Connector ROHS")
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CJT-Changjiang-Connectors-A2505WV-3P_C225432.pdf")
+				(field
+					(name "Description") "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 插件,P=2.5mm Wire To Board Connector ROHS")
 			)
 			(libsource
-				(lib "Connector_Generic")
-				(part "Conn_01x03")
-				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+				(lib "copper-lcsc")
+				(part "A2505WV-3P_C225432")
+				(description "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 插件,P=2.5mm Wire To Board Connector ROHS")
 			)
 			(property
 				(name "LCSC")
-				(value "C48579978")
+				(value "C225432")
 			)
 			(property
 				(name "MPN")
-				(value "A2501WV-3P")
+				(value "A2505WV-3P")
 			)
 			(property
 				(name "Manufacturer")
@@ -509,6 +965,10 @@
 				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
 			)
 			(property
+				(name "Source")
+				(value "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(property
 				(name "Sheetname")
 				(value "feetech-halfduplex-ws2")
 			)
@@ -518,11 +978,7 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Connector*:*_1x??_*")
+				(value "C225432 A2505WV-3P connector")
 			)
 			(sheetpath
 				(names "/")
@@ -1313,34 +1769,34 @@
 			(lib_id "")
 			(members
 				(member
-					(uuid "/f2ab86a7-65d4-527f-87df-a10c3cff9cf3")
-				)
-				(member
-					(uuid "/e73cd2b7-e3cc-56e7-a06e-78efe9f750b1")
-				)
-				(member
-					(uuid "/ef00339f-7cef-5c76-9169-d4c794011d07")
-				)
-				(member
-					(uuid "/97d14b85-3efe-50d4-8d95-37d124e3a348")
-				)
-				(member
-					(uuid "/78657657-0bd8-536e-b31e-929a46807748")
-				)
-				(member
-					(uuid "/62698e5f-cbb1-5160-8f9c-638da3af6a47")
-				)
-				(member
-					(uuid "/4ff74615-89ab-5c8e-b000-ac104d9d723f")
+					(uuid "/1dab9687-79eb-59dc-a439-c6cc60d317f0")
 				)
 				(member
 					(uuid "/29e666fd-9a9e-5938-a024-ed96dd79d18f")
 				)
 				(member
+					(uuid "/4ff74615-89ab-5c8e-b000-ac104d9d723f")
+				)
+				(member
 					(uuid "/4c38462b-e619-5047-9a41-7cc9acabd2f9")
 				)
 				(member
-					(uuid "/1dab9687-79eb-59dc-a439-c6cc60d317f0")
+					(uuid "/62698e5f-cbb1-5160-8f9c-638da3af6a47")
+				)
+				(member
+					(uuid "/78657657-0bd8-536e-b31e-929a46807748")
+				)
+				(member
+					(uuid "/e73cd2b7-e3cc-56e7-a06e-78efe9f750b1")
+				)
+				(member
+					(uuid "/97d14b85-3efe-50d4-8d95-37d124e3a348")
+				)
+				(member
+					(uuid "/ef00339f-7cef-5c76-9169-d4c794011d07")
+				)
+				(member
+					(uuid "/f2ab86a7-65d4-527f-87df-a10c3cff9cf3")
 				)
 			)
 		)
@@ -1517,45 +1973,6 @@
 		)
 		(libpart
 			(lib "Connector_Generic")
-			(part "Conn_01x03")
-			(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			(footprints
-				(fp "Connector*:*_1x??_*")
-			)
-			(fields
-				(field
-					(name "Reference") "J")
-				(field
-					(name "Value") "Conn_01x03")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "Pin_1")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "Pin_2")
-					(type "passive")
-				)
-				(pin
-					(num "3")
-					(name "Pin_3")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Connector_Generic")
 			(part "Conn_01x04")
 			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(footprints
@@ -1667,6 +2084,28 @@
 			)
 		)
 		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+		(libpart
 			(lib "Transistor_BJT")
 			(part "MMBT3906")
 			(description "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23")
@@ -1708,27 +2147,180 @@
 				)
 			)
 		)
+		(libpart
+			(lib "copper-lcsc")
+			(part "A2505WV-3P_C225432")
+			(description "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 插件,P=2.5mm Wire To Board Connector ROHS")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CJT-Changjiang-Connectors-A2505WV-3P_C225432.pdf")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "A2505WV-3P")
+				(field
+					(name "Footprint") "copper-lcsc:CONN-TH_A2505WV-3P")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CJT-Changjiang-Connectors-A2505WV-3P_C225432.pdf")
+				(field
+					(name "Description") "-40℃~+105℃ 1 1x3P 2.5mm 250V 3 3A 3P Brass PA66 Through Hole Tin UL94V-0 插件,P=2.5mm Wire To Board Connector ROHS")
+				(field
+					(name "LCSC") "C225432")
+				(field
+					(name "MPN") "A2505WV-3P")
+				(field
+					(name "Manufacturer") "CJT(Changjiang Connectors)")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "~")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "~")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "copper-lcsc")
+			(part "H5VSD3B_C20615806")
+			(description "-55℃~+155℃ 1.5pF 200nA 20V 25A@8/20us 500W@8/20us 5V 9V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS")
+			(docs "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756315097717858304")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "H5VSD3B")
+				(field
+					(name "Footprint") "copper-lcsc:SOD-323_L1.8-W1.3-LS2.7-BI")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756315097717858304")
+				(field
+					(name "Description") "-55℃~+155℃ 1.5pF 200nA 20V 25A@8/20us 500W@8/20us 5V 9V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS")
+				(field
+					(name "LCSC") "C20615806")
+				(field
+					(name "MPN") "H5VSD3B")
+				(field
+					(name "Manufacturer") "hongjiacheng")
+				(field
+					(name "JLC Class") "Preferred")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "~")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "copper-lcsc")
+			(part "SMAJ9.0A_C283976")
+			(description "-55℃~+150℃ 10V 15.4V 25.97A 400W@10/1000us 5uA 9V TVS Unidirectional SMA(DO-214AC) ESD and Surge Protection (TVS/ESD) ROHS")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_DOWO-SMAJ9-0A_C283976.pdf")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SMAJ9.0A")
+				(field
+					(name "Footprint") "copper-lcsc:SMA_L4.3-W2.6-LS5.0-RD")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_DOWO-SMAJ9-0A_C283976.pdf")
+				(field
+					(name "Description") "-55℃~+150℃ 10V 15.4V 25.97A 400W@10/1000us 5uA 9V TVS Unidirectional SMA(DO-214AC) ESD and Surge Protection (TVS/ESD) ROHS")
+				(field
+					(name "LCSC") "C283976")
+				(field
+					(name "MPN") "SMAJ9.0A")
+				(field
+					(name "Manufacturer") "DOWO")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "~")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "copper-lcsc")
+			(part "SPZ1CM221E08O00RAXXX_C122241")
+			(description "-55℃~+105℃ 16V 2.5mm 2.7A@100kHz 2000hrs@105℃ 20mΩ@100kHz 220uF 6.3mm 8mm Polarized ±20% Plugin,D6.3xL8mm Polymer Aluminum Capacitors ROHS")
+			(docs "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151538_AISHI-Aihua-Group-SPZ1CM221E08O00RAXXX_C122241.pdf")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "SPZ1CM221E08O00RAXXX")
+				(field
+					(name "Footprint") "copper-lcsc:CAP-TH_BD6.3-P2.50-D1.0-FD")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/lcsc_datasheet_1811151538_AISHI-Aihua-Group-SPZ1CM221E08O00RAXXX_C122241.pdf")
+				(field
+					(name "Description") "-55℃~+105℃ 16V 2.5mm 2.7A@100kHz 2000hrs@105℃ 20mΩ@100kHz 220uF 6.3mm 8mm Polarized ±20% Plugin,D6.3xL8mm Polymer Aluminum Capacitors ROHS")
+				(field
+					(name "LCSC") "C122241")
+				(field
+					(name "MPN") "SPZ1CM221E08O00RAXXX")
+				(field
+					(name "Manufacturer") "AISHI(Aihua Group)")
+				(field
+					(name "JLC Class") "Extended")
+				(field
+					(name "Source") "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "~")
+					(type "input")
+				)
+			)
+		)
 	)
 	(libraries
 		(library
-			(logical "74xGxx")
-			(uri "${KICAD10_SYMBOL_DIR}/74xGxx.kicad_sym")
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
 		)
 		(library
-			(logical "Connector")
-			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
-		)
-		(library
-			(logical "Connector_Generic")
-			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
-		)
-		(library
-			(logical "Device")
-			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
-		)
-		(library
-			(logical "Transistor_BJT")
-			(uri "${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym")
+			(logical "copper-lcsc")
+			(uri "${KIPRJMOD}/libs/copper-lcsc.kicad_sym")
 		)
 	)
 	(nets
@@ -1752,6 +2344,24 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C4")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "input")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "~_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "J1")
 				(pin "1")
 				(pinfunction "Pin_1_1")
@@ -1760,13 +2370,13 @@
 			(node
 				(ref "J2")
 				(pin "1")
-				(pinfunction "Pin_1_1")
+				(pinfunction "~_1")
 				(pintype "passive")
 			)
 			(node
 				(ref "J3")
 				(pin "1")
-				(pinfunction "Pin_1_1")
+				(pinfunction "~_1")
 				(pintype "passive")
 			)
 			(node
@@ -1861,15 +2471,21 @@
 			(name "SDATA")
 			(class "Default")
 			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "J2")
 				(pin "3")
-				(pinfunction "Pin_3_3")
+				(pinfunction "~_3")
 				(pintype "passive")
 			)
 			(node
 				(ref "J3")
 				(pin "3")
-				(pinfunction "Pin_3_3")
+				(pinfunction "~_3")
 				(pintype "passive")
 			)
 			(node
@@ -1978,15 +2594,27 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C4")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "input")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "~_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "J2")
 				(pin "2")
-				(pinfunction "Pin_2_2")
+				(pinfunction "~_2")
 				(pintype "passive")
 			)
 			(node
 				(ref "J3")
 				(pin "2")
-				(pinfunction "Pin_2_2")
+				(pinfunction "~_2")
 				(pintype "passive")
 			)
 			(node

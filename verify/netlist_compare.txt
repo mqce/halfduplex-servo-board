@@ -1,10 +1,10 @@
-OK   GND: 10 pins
+﻿OK   GND: 11 pins
 OK   VCC: 9 pins
 OK   MCU_TX: 4 pins
 OK   MCU_RX: 3 pins
 OK   TXEN: 4 pins
 OK   QB: 2 pins
-OK   SDATA: 5 pins
+OK   SDATA: 6 pins
 OK   VSERVO: 4 pins
 nets in board not in intent: []; unnamed nets: []; unconnected (NC) nets: 0
 RESULT PASS
