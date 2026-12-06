@@ -551,6 +551,7 @@
 		(property "Reference" "C1"
 			(at 0 1.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a6df18f3-66cd-412a-ba65-edba36d1a62f")
 			(effects
 				(font
@@ -748,12 +749,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 0 2.163 0)
+			(at 0 0.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b9d6d86c-d8aa-4c1c-aa9d-fd70365446df")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -947,12 +949,12 @@
 		(descr "SPZ1CM221E08O00RAXXX (C122241) Plugin,D6.3xL8mm — -55℃~+105℃ 16V 2.5mm 2.7A@100kHz 2000hrs@105℃ 20mΩ@100kHz 220uF 6.3mm 8mm Polarized ±20% Plugin,D6.3xL8mm Polymer Alumin | Source: JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad | easyeda:1a9b494b74c34d3b879eb7f824b3824d")
 		(tags "C122241 SPZ1CM221E08O00RAXXX LCSC JLCPCB")
 		(property "Reference" "C4"
-			(at 0 -4.2 180)
+			(at 0 -4.26 180)
 			(layer "F.SilkS")
 			(uuid "02bb0b46-8877-4361-b56a-edd6b1f47bda")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -1203,12 +1205,12 @@
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J1"
-			(at 0 -2.38 90)
+			(at 0 10.08 180)
 			(layer "F.SilkS")
 			(uuid "ad79f524-e15e-46aa-badd-522c231bef58")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -1918,12 +1920,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 0 1.766 270)
+			(at 0 0.95 0)
 			(layer "F.SilkS")
-			(uuid "31c2aac4-eb5c-4bf1-9be0-c335146031e3")
+			(hide yes)
+			(uuid "983b7b72-3aa2-4948-bd99-10652a5ee60f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -1931,7 +1934,7 @@
 		(property "Value" "10k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
-			(uuid "bfd2fa44-e6e5-4e51-9376-d7a7add249f8")
+			(uuid "1c8cf495-4091-41b0-9039-5ec7c6f8e6fc")
 			(effects
 				(font
 					(size 1 1)
@@ -1943,7 +1946,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dac3eced-82c9-4a8e-9922-c61997632717")
+			(uuid "3c52128d-b21f-46b6-a375-cf44537a20af")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1954,7 +1957,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "214db6e4-1c47-48c0-b6b5-6474428e8739")
+			(uuid "3474a19d-343b-4139-97ea-ea7a7d7b5794")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2119,6 +2122,7 @@
 		(property "Reference" "H3"
 			(at -0.001 -3.495 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ea2a9626-5535-41fe-86bf-c3040e888509")
 			(effects
 				(font
@@ -2231,7 +2235,7 @@
 			(uuid "205a5cc3-73db-4579-9813-035e996a37a2")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -2429,6 +2433,7 @@
 		(property "Reference" "H1"
 			(at -1.649 3.495 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b5d34e83-fd7f-4810-b833-f734c2212d50")
 			(effects
 				(font
@@ -2538,6 +2543,7 @@
 		(property "Reference" "R5"
 			(at 0 0.85 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "eab77b02-9100-4493-9d63-7193ace9ee89")
 			(effects
 				(font
@@ -2735,7 +2741,7 @@
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U2"
-			(at -2.79 -0.9 0)
+			(at -2.79 -0.4 0)
 			(layer "F.SilkS")
 			(uuid "3f16e6f9-51b0-4275-b29a-602bc6e27ea8")
 			(effects
@@ -3177,6 +3183,7 @@
 		(property "Reference" "H4"
 			(at -0.001 -3.495 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5e4da1a7-6531-48e3-89fd-b1c7ac683564")
 			(effects
 				(font
@@ -3284,12 +3291,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 0 -1.766 270)
+			(at 0 0.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "c27dc326-ad06-4ba5-a665-2aafe4fcf2fb")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -3484,17 +3492,17 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q1"
-			(at -1.304 -2.743 0)
+			(at -2.67 1.4 0)
 			(layer "F.SilkS")
 			(uuid "1ee1a8c2-fa3e-47fd-a602-25de9ea2c748")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Value" "MMBT3906"
+		(property "Value" "SS8550"
 			(at 0 2.4 180)
 			(layer "F.Fab")
 			(uuid "8a3b74fc-7e31-4604-b536-0f0cc72625a4")
@@ -3505,7 +3513,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8644231217485619200"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810161212_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--SS8550-Y2-RANGE-200-350_C8542.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3516,7 +3524,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+150℃ 1 PNP 100 100nA 200mA 200mW 300MHz 300mV 40V 5V PNP SOT-23 Bipolar (BJT) ROHS"
+		(property "Description" "-55℃~+150℃ 1 PNP 1.5A 100MHz 100nA 200 25V 300mW 500mV 5V PNP SOT-23 Bipolar (BJT) ROHS — JLC Basic C8542"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3563,7 +3571,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7420354"
+		(property "LCSC" "C8542"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3575,7 +3583,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3906"
+		(property "MPN" "SS8550 Y2(RANGE:200-350)"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3587,7 +3595,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "hongjiacheng"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co Ltd"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3599,11 +3607,23 @@
 				)
 			)
 		)
-		(property "JLC Class" "Preferred"
+		(property "JLC Class" "Basic"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bf2d0e0c-f2be-4a11-a29f-437f69d0052c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Source" "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42d598df-66a7-4fcb-8e18-debae707b929")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3888,7 +3908,7 @@
 			(roundrect_rratio 0.25)
 			(net "QB")
 			(pinfunction "B_1")
-			(pintype "input")
+			(pintype "passive")
 			(uuid "885a94a9-ee9c-45a5-a65a-52fd925bf65d")
 		)
 		(pad "2" smd roundrect
@@ -3931,12 +3951,13 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at -2.456 -1.753 0)
+			(at 0.15 0.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e4c47974-a201-4083-8586-dad62420938f")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4130,12 +4151,12 @@
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U1"
-			(at -3.37 -2.743 0)
+			(at -2.73 1.4 0)
 			(layer "F.SilkS")
 			(uuid "2ac093c1-76f5-4816-8bb0-56df35838711")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4560,6 +4581,7 @@
 		(property "Reference" "H2"
 			(at -0.001 3.495 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "44f8e5a1-f153-4172-bf5f-5e284a68018f")
 			(effects
 				(font
@@ -4667,12 +4689,13 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at 0 -1.513 0)
+			(at 0.05 0.95 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6b1fe3e3-651c-4c76-8264-9e4d8c6c0690")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4866,12 +4889,12 @@
 		(descr "SMAJ9.0A (C283976) SMA(DO-214AC) — -55℃~+150℃ 10V 15.4V 25.97A 400W@10/1000us 5uA 9V TVS Unidirectional SMA(DO-214AC) ESD and Surge Protection (TVS/ESD) RO | Source: JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com) — converted locally by Copper for KiCad | easyeda:c60688fa8e434b729e7da7bce41cc64f")
 		(tags "C283976 SMAJ9.0A LCSC JLCPCB")
 		(property "Reference" "D2"
-			(at 2.458 -2.663 0)
+			(at 0.3 -2.663 0)
 			(layer "F.SilkS")
 			(uuid "d4fc2ecf-e508-4fd5-a7f0-0cd233322fee")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -5171,6 +5194,7 @@
 		(property "Reference" "J4"
 			(at -5.8 -1.6 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f2ac7110-bf67-4a7f-a69d-d993db1f0b71")
 			(effects
 				(font
@@ -5554,7 +5578,7 @@
 			(uuid "5a411899-45ee-4163-bae3-20472649e0b6")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -5883,6 +5907,17 @@
 		(layer "Edge.Cuts")
 		(uuid "36177026-8056-45a7-a0f7-3dbc4ee8f72d")
 	)
+	(gr_text "4-7.4V"
+		(at 104.8 117 0)
+		(layer "F.SilkS")
+		(uuid "bf3cad95-d8b9-4f1f-bd97-e8c5e213d050")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "+"
 		(at 106.7 120.5 0)
 		(layer "F.SilkS")
@@ -5905,17 +5940,6 @@
 			)
 		)
 	)
-	(gr_text "4-7.4V"
-		(at 104.8 116.8 0)
-		(layer "F.SilkS")
-		(uuid "bf3cad95-d8b9-4f1f-bd97-e8c5e213d050")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-		)
-	)
 	(gr_text "V"
 		(at 112.74 106.85 0)
 		(layer "F.SilkS")
@@ -5927,10 +5951,10 @@
 			)
 		)
 	)
-	(gr_text "-"
-		(at 118.7 120.5 0)
+	(gr_text "G"
+		(at 115.28 106.85 0)
 		(layer "F.SilkS")
-		(uuid "c0ffee01-0001-4a11-8c01-000000000008")
+		(uuid "c0ffee01-0001-4a11-8c01-000000000003")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -5938,10 +5962,10 @@
 			)
 		)
 	)
-	(gr_text "G"
-		(at 115.28 106.85 0)
+	(gr_text "-"
+		(at 118.7 120.5 0)
 		(layer "F.SilkS")
-		(uuid "c0ffee01-0001-4a11-8c01-000000000003")
+		(uuid "c0ffee01-0001-4a11-8c01-000000000008")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -5983,7 +6007,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 121.22 119.15 90)
+		(at 121.22 119.7 90)
 		(layer "F.SilkS")
 		(uuid "c0ffee01-0001-4a11-8c01-000000000009")
 		(effects
@@ -5994,7 +6018,7 @@
 		)
 	)
 	(gr_text "3V3"
-		(at 123.76 119.15 90)
+		(at 123.76 119.7 90)
 		(layer "F.SilkS")
 		(uuid "c0ffee01-0001-4a11-8c01-00000000000a")
 		(effects
@@ -6050,34 +6074,10 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "4-7.4V"
-		(at 104.8 116.8 0)
-		(layer "B.SilkS")
-		(uuid "d8e537f5-5f22-41f3-bd9d-a23045f2cad5")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
 	(gr_text "V"
 		(at 112.74 106.85 0)
 		(layer "B.SilkS")
 		(uuid "d58d8ef4-073c-4ee8-baa0-e2dd854516c3")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J2 SERVO"
-		(at 112.74 108.2 0)
-		(layer "B.SilkS")
-		(uuid "7bce5e72-4571-4f5d-a7f8-c7996f28857b")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -6110,34 +6110,10 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "G"
-		(at 121.22 119.4 0)
-		(layer "B.SilkS")
-		(uuid "3ca9f76c-0cad-4639-899a-57c131c8ed43")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
 	(gr_text "S"
 		(at 122.6 106.85 0)
 		(layer "B.SilkS")
 		(uuid "855a08a7-4996-4a84-888c-073927f832df")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "3V3"
-		(at 123.76 119.4 0)
-		(layer "B.SilkS")
-		(uuid "dd78d1d4-7198-4164-838d-c3a34e8bf063")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -6158,18 +6134,6 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "J3 SERVO"
-		(at 125.14 108.2 0)
-		(layer "B.SilkS")
-		(uuid "35c39c6f-03a8-4e17-b160-36e7e1f49d5a")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
 	(gr_text "G"
 		(at 127.68 106.85 0)
 		(layer "B.SilkS")
@@ -6182,10 +6146,22 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "J1"
-		(at 131.3 123.2 0)
+	(gr_text "G"
+		(at 121.22 119.4 90)
 		(layer "B.SilkS")
-		(uuid "27d48bed-cfa9-4e91-a72e-9999f8bf6897")
+		(uuid "3ca9f76c-0cad-4639-899a-57c131c8ed43")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "3V3"
+		(at 123.76 119.4 90)
+		(layer "B.SilkS")
+		(uuid "dd78d1d4-7198-4164-838d-c3a34e8bf063")
 		(effects
 			(font
 				(size 0.8 0.8)

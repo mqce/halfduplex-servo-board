@@ -26,7 +26,7 @@ Sections below this heading describe the 2026-12-03 24 × 28 mm / A2501 board ex
 Variant of ../feetech-halfduplex-ws (commit 0202cc6, unchanged). Requested 2026-12-03 (t35u):
 "j4をよくあるターミナルブロックに変えて、出力を2系統にしたバージョンを作って。あとm2の穴を4隅に。"
 Then t39u: "せっかくだけど、基板を小さくしたいのでネジ穴を全部無くして" — H1–H4 and their keepouts removed, outline shrunk.
-Circuit is identical to ws (Q1 MMBT3906 TX inverter; U1 SN74LVC1G126 bus driver; U2 SN74LVC1G125 RX gate; 10k pull-ups on SDATA/RX/TX; 20k TXEN pull-down; 100 nF per IC; 22 uF bulk on VSERVO). Same LCSC numbers for all of these.
+Circuit is identical to ws (Q1 SS8550 / C8542 Basic as the TX inverter, replacing MMBT3906; U1 SN74LVC1G126 bus driver; U2 SN74LVC1G125 RX gate; 10k pull-ups on SDATA/RX/TX; 20k TXEN pull-down; 100 nF per IC; 22 uF bulk on VSERVO).
 
 ## Changes vs ws
 | Item | ws | ws2 |
@@ -45,7 +45,7 @@ Net classes: GND/VCC Power 0.5 mm, VSERVO ServoPower (3.0 mm, locked spine/bar t
 |---|---|---|---|---|
 | U1 | SN74LVC1G126DBVR | C7834 | Extended | 56,112 |
 | U2 | SN74LVC1G125DBVR | C23654 | Extended | 95,580 |
-| Q1 | MMBT3906 | C7420354 | Preferred (Extended, no feeder fee on Economic) | 479,477 |
+| Q1 | SS8550 | C8542 | Basic | JLC Basic PNP SOT-23 |
 | J1 | 1x4 2.54 header | C32713270 | Extended (THT) | 96,780 |
 | J2, J3 | A2501WV-3P | C48579978 | Extended (THT) | 3,516 |
 | J4 | KF301-5.0-2P | C474881 | Extended (THT) | 39,669 |

@@ -15,23 +15,23 @@ Feetech バスサーボ（SCS0009 / STS3032 など）を ESP32 などから制�
 | MCU 側 | J1 2.54 mm 1×4。表面・裏面とも GND / 3V3 / ESP_TX / ESP_RX。ESP_TX は J1.3 で、ESP の TX をストレートに挿す。VCC は MCU の I/O 電圧（3.3 V）専用。5 V を入れると MCU_RX が 5 V になり ESP32 を壊す |
 | 信号保護 | D1 H5VSD3B（5 V、1.5 pF、双方向）を SDATA–GND に、J3 の近く |
 | 電源保護 | D2 SMAJ9.0A（カソードが VSERVO）。2S の 8.4 V では導通しない。C4 は 220 µF / 16 V ポリマー（低 ESR）。C3 は 22 µF / 25 V のまま |
-| 回路 | Q1 MMBT3906 による TX 反転、U1 SN74LVC1G126（バスドライバ）、U2 SN74LVC1G125（RX ゲート）。SDATA/RX/TX に 10 kΩ プルアップ、TXEN に 20 kΩ プルダウン。IC ごと 100 nF |
+| 回路 | Q1 SS8550（JLC Basic）による TX 反転、U1 SN74LVC1G126（バスドライバ）、U2 SN74LVC1G125（RX ゲート）。SDATA/RX/TX に 10 kΩ プルアップ、TXEN に 20 kΩ プルダウン。IC ごと 100 nF |
 
 ## 部品表（JLCPCB）
 
 在庫確認日: 追加部品は 2026-12-05（JLC 実装在庫）。既存の抵抗・IC は 2026-12-03。
 
-JLCPCB の見積では Extended が 7 種（U1、U2、J1、J2/J3、J4、D2、C4）で、フィーダー費用の目安は約 $21/注文です。D1 と Q1 は Preferred です。THT（J1、J2、J3、J4、C4）は手ハンダにするなら BOM/CPL から外してください。M2 穴（H1–H4）は BOM/CPL に入っていません。在庫は 2026-12-05 に 5 枚分を確認し、不足はありませんでした。
+JLCPCB の見積では SMT Extended は U1、U2、D1、D2 など。Q1 は SS8550（C8542）で **Basic**。THT（J1、J2、J3、J4、C4）は手ハンダにするなら BOM/CPL から外してください。M2 穴（H1–H4）は BOM/CPL に入っていません。
 
 | Ref | 部品 | LCSC | 区分 | 備考 |
 |---|---|---|---|---|
 | U1 | SN74LVC1G126DBVR | C7834 | Extended | SMT。Economic のフィーダー費用対象 |
 | U2 | SN74LVC1G125DBVR | C23654 | Extended | 同上 |
-| Q1 | MMBT3906 | C7420354 | Preferred | Economic ではフィーダー費用なし |
+| Q1 | SS8550 | C8542 | Basic | 旧 MMBT3906 の代替。フィーダー費用なし |
 | J1 | 2.54 mm 1×4 ピンヘッダ | C32713270 | Extended（THT） | 手ハンダ可（その場合は BOM/CPL から外す） |
 | J2, J3 | A2505WV-3P | C225432 | Extended（THT） | 手ハンダ可。Molex 5267 互換。在庫確認 2026-12-05 |
 | J4 | KF301-5.0-2P | C474881 | Extended（THT） | 同上。メーカー定格 17 A / 250 V、14–22 AWG |
-| D1 | H5VSD3B | C20615806 | Preferred | SDATA の ESD。1.5 pF、Vrwm 5 V、双方向 |
+| D1 | H5VSD3B | C20615806 | Extended（旧 Preferred） | SDATA の ESD。1.5 pF、Vrwm 5 V、双方向 |
 | R1, R2, R4, R5 | 10 kΩ 0402 | C25744 | Basic | |
 | R3 | 20 kΩ 0402 | C25765 | Basic | TXEN プルダウン |
 | C1, C2 | 100 nF 0402 | C1525 | Basic | |
@@ -39,7 +39,7 @@ JLCPCB の見積では Extended が 7 種（U1、U2、J1、J2/J3、J4、D2、C4�
 | C4 | 220 µF 16 V ポリマー | C122241 | Extended（THT） | サーボ電源のバルク。低 ESR。手ハンダ可 |
 | D2 | SMAJ9.0A | C283976 | Extended | VSERVO–GND。カソードが VSERVO |
 
-D1 は Preferred なのでフィーダー費用はありません。THT を自分でハンダする場合は、J1、J2、J3、J4 を BOM/CPL から外してください。
+D1 は現在 Extended です。THT を自分でハンダする場合は、J1、J2、J3、J4 を BOM/CPL から外してください。
 
 製造データは `fab/` にあります。
 
@@ -47,7 +47,7 @@ D1 は Preferred なのでフィーダー費用はありません。THT を自�
 - `feetech-halfduplex-ws2-BOM-JLCPCB.csv` / `...-CPL-JLCPCB.csv`
 - `feetech-halfduplex-ws2-JLCPCB-all.zip` … 上記をまとめた発注用一式
 
-CPL の回転（Copper が SOT-23 に +270° 補正）: Q1 / U1 = 90°、U2 = 270°、J1 = 90°。D1 / J2 / J3 / J4 = 0°。D2 と C4 は 180°（カソードと + が J4 側を向く）。発注前に JLC の実装プレビューで向きを必ず確認してください。
+CPL の回転: Q1 / U1 = 90°、U2 = 270°、J1 = 90°。D1 / J2 / J3 / J4 = 0°。D2 と C4 は 180°（カソードと + が J4 側を向く）。Q1 は SS8550（C8542）だがフットプリントは従来どおり SOT-23 なので、CPL は以前と同じ 90° のまま。発注前に JLC の実装プレビューで向きを必ず確認してください。
 
 ## 設計判断と理由
 
