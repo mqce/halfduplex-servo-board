@@ -2,7 +2,7 @@
 
 ## 2026-12-05 revision (review vs Waveshare Bus Servo Driver HAT A)
 
-Board is **38 × 25 mm** (outline origin 100, 100). This board is the general-purpose adapter: 5 V from `usbc-power-split-board`, or a servo supply in the 4-7.4 V range printed on the board. Do not feed a full 2S charge (8.4 V) into the servos. The servo-rail bulk and the 9 V TVS live here. The power board stays a dedicated 5 V feed (PTC + SMAJ5.0A); its C1 should be a small USB/ESP capacitor, not a second 470 µF in series with C4.
+Board is **38 × 25 mm** (outline origin 100, 100). This board is the general-purpose adapter: 5 V from `usbc-power-split-board`, or a servo supply in the 4-7.4 V range printed on the board. Do not feed a full 2S charge (8.4 V) into the servos. The servo-rail bulk and the 9 V TVS live here. The power board stays a dedicated 5 V feed (PTC + SMAJ5.0A); its C1 is a small USB/ESP capacitor (**47 µF / ≥16 V**, DNP, recommended LCSC C45100 = 47 µF 50 V), not a second 470 µF stacked with C4.
 
 | Change | Detail |
 |---|---|
